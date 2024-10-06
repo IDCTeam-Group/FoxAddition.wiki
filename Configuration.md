@@ -1,4 +1,4 @@
-# How can I manually implement the condition system in the checks?
+# 1. How can I manually implement the condition system in the checks?
 
 The condition system allows players to bypass detection if they have **high ping** or if the server is **experiencing low TPS**. If the player meets the condition, they will be detected; otherwise, they won’t be flagged by FoxAddition. This feature is only available in some checks within the `checks.yml` file, but you can manually add it to any check that has this option:
 ```yaml
