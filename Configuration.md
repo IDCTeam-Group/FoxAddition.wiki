@@ -48,5 +48,3 @@ condition system, like:
 >             nan: true
 >             infinite: true
 > ```
-
-> If you still has questions or problems, [join to the discord server](https://discord.com/invite/FTtVXfj).
