@@ -37,8 +37,7 @@ condition system, like:
             minium: 15.0
 ```
 
-### But, why only in that option?
-Because like the check `mechanics.blockplace`, don't has the system of follow conditions to detect.
+**But, why only in that option?** Because like the check `mechanics.blockplace`, don't has the system of follow conditions to detect.
 Example:
 ```yaml
     invalid:
