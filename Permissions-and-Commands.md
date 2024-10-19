@@ -6,5 +6,5 @@
 # 🌴 Commands
 - **/foxaddition notify** - Send a notify to all users with the permission `foxac.notifications`.
 - **/foxaddition verbose** - Enable/Disable the verbose output.
-- **/foxaddition reload** - Reload configuration files, if you use FileWatcher, this reload automatically.
+- **/foxaddition reload** - Reload configuration files.  `(Only Legacy: if you use FileWatcher, this reload automatically)`
 - **/foxaddition discordtest** - Test DiscordSRV hook to see if this works correctly. `(Only Legacy)`
